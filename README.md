@@ -55,21 +55,6 @@ The testbench writes `11111111`, `22222222`, `33333333`, `44444444` to address `
 
 Write burst (address accepted, four data beats with `WLAST`, `BVALID`/`BREADY` response), followed by a read burst returning the same four words with `RLAST` on the fourth.
 
-## Limitations
-
-- Burst length is fixed at 4 beats. `AWLEN`, `AWSIZE`, `AWBURST` and the read equivalents are not implemented.
-- No transaction IDs (`AWID`, `BID`, `ARID`, `RID`), so no out-of-order or interleaved transactions.
-- Responses are always `OKAY`. There is no `SLVERR`/`DECERR` handling for out-of-range addresses.
-- Address and write data are not accepted at the same time. The slave waits for the address first.
-- Verified by waveform inspection with a directed testbench, not by a randomised or self-checking one.
-
-## Possible improvements
-
-- Configurable burst length using `AWLEN` / `ARLEN`
-- Self-checking testbench with automatic pass/fail
-- Error responses for invalid addresses
-- Transaction ID support
-
 ## Tools
 
 Verilog HDL, Xilinx Vivado 2025.2
