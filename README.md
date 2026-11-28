@@ -51,7 +51,7 @@ The testbench writes `11111111`, `22222222`, `33333333`, `44444444` to address `
 
 ## Waveform
 
-![Write burst then read burst](docs/Output.png)
+![Write burst then read burst](Output.png)
 
 Write burst (address accepted, four data beats with `WLAST`, `BVALID`/`BREADY` response), followed by a read burst returning the same four words with `RLAST` on the fourth.
 
