@@ -37,7 +37,7 @@ A 32-bit AXI4 slave that controls a small on-chip RAM. It has independent write 
 |---|---|
 | `main.v` | AXI4 RAM controller (design) |
 | `Testbench.v` | Testbench: one 4-beat write burst, then a 4-beat read burst |
-| `docs/waveform.png` | Simulation waveform (see below) |
+| `Output.png` | Simulation waveform (see below) |
 
 ## Simulation
 
